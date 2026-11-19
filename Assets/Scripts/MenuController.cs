@@ -10,4 +10,14 @@ public class MenuController : MonoBehaviour
         Debug.Log("Quit");
         Application.Quit();
     }
+    public void Retry(){
+        Time.timeScale = 1f;
+        if(GameManager.lastLevel == "Level2"){
+            SceneManager.LoadScene("Level2");
+        }
+        else{
+            SceneManager.LoadScene("Level1");
+        }
+        
+    }
 }
