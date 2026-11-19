@@ -22,6 +22,7 @@ public class GameManager : MonoBehaviour
     public static int seedsResult;
     public static int totalSeedsResult;
     public static float timeTaken;
+        public static string lastLevel;
     void Start()
     {
         Instance = this;
@@ -59,6 +60,7 @@ public class GameManager : MonoBehaviour
         }
     }
     void EndGame(bool didWin){
+        lastLevel = SceneManager.GetActiveScene().name;
         timeTaken = runLength - TimeLeft;
         gameOver = true;
         if(didWin){

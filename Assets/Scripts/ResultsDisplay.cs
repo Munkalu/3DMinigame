@@ -1,13 +1,18 @@
 using UnityEngine;
 using TMPro;
 using UnityEngine.UI;
+using UnityEngine.SceneManagement;
 public class ResultsDisplay : MonoBehaviour
 {
     [SerializeField] TMP_Text titleText;
     [SerializeField] TMP_Text statsText;
     [SerializeField] Image[] starImages;
+    [SerializeField] GameObject myButton;
+    [SerializeField] GameObject pebbleDance;
     void Start()
     {
+        myButton.SetActive(GameManager.won && GameManager.lastLevel == "Level1");
+        pebbleDance.SetActive(GameManager.won);
         for(int i =0; i<3; i++){
             if(i<GameManager.stars){
                 starImages[i].color = new Color(1f,0.8f,.2f);
@@ -16,7 +21,7 @@ public class ResultsDisplay : MonoBehaviour
                 starImages[i].color = Color.gray;
             }
             
-        }
+        } 
         if(GameManager.won){
             titleText.text = "Level Complete!";
         }

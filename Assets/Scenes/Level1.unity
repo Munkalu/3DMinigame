@@ -4143,7 +4143,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: d21d835239cd10e479208647bb0ae0a8, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Checkpoint
-  flagRenderer: {fileID: 0}
+  flagRenderer: {fileID: 500329771}
 --- !u!1 &507264182
 GameObject:
   m_ObjectHideFlags: 0
@@ -12842,7 +12842,7 @@ Transform:
   m_GameObject: {fileID: 1194898525}
   serializedVersion: 2
   m_LocalRotation: {x: 0.48814803, y: -0.18744211, z: 0.10821976, w: 0.8454972}
-  m_LocalPosition: {x: -2, y: 5, z: -3}
+  m_LocalPosition: {x: 1, y: 15, z: -10}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -13379,7 +13379,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::HamsterVisual
   ball: {fileID: 1425492537}
-  footOffset: 0.4
+  footOffset: 0.7
 --- !u!1 &1261653381
 GameObject:
   m_ObjectHideFlags: 0
@@ -18078,6 +18078,18 @@ PrefabInstance:
     m_TransformParent: {fileID: 0}
     m_Modifications:
     - target: {fileID: -8679921383154817045, guid: b2803bd855a7f564fbc12560fd16ca78, type: 3}
+      propertyPath: m_LocalScale.x
+      value: 1.35
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: b2803bd855a7f564fbc12560fd16ca78, type: 3}
+      propertyPath: m_LocalScale.y
+      value: 1.35
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: b2803bd855a7f564fbc12560fd16ca78, type: 3}
+      propertyPath: m_LocalScale.z
+      value: 1.35
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: b2803bd855a7f564fbc12560fd16ca78, type: 3}
       propertyPath: m_LocalPosition.x
       value: -5.1786027
       objectReference: {fileID: 0}
@@ -18116,6 +18128,10 @@ PrefabInstance:
     - target: {fileID: -8679921383154817045, guid: b2803bd855a7f564fbc12560fd16ca78, type: 3}
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: b2803bd855a7f564fbc12560fd16ca78, type: 3}
+      propertyPath: m_ConstrainProportionsScale
+      value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 919132149155446097, guid: b2803bd855a7f564fbc12560fd16ca78, type: 3}
       propertyPath: m_Name
@@ -20560,7 +20576,7 @@ MonoBehaviour:
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 2140702610}
-  m_Enabled: 0
+  m_Enabled: 1
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: d21d835239cd10e479208647bb0ae0a8, type: 3}
   m_Name: 
