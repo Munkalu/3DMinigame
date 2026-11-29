@@ -8,10 +8,12 @@ public class ResultsDisplay : MonoBehaviour
     [SerializeField] Image[] starImages;
     [SerializeField] GameObject myButton;
     [SerializeField] GameObject pebbleDance;
+    [SerializeField] GameObject pebblesDance;
     void Start()
     {
         myButton.SetActive(GameManager.won && GameManager.lastLevel == "Level1");
         pebbleDance.SetActive(GameManager.won);
+        pebblesDance.SetActive(GameManager.won);
         for(int i =0; i<3; i++){
             if(i<GameManager.stars){
                 starImages[i].color = new Color(1f,0.8f,.2f);
