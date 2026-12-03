@@ -10297,6 +10297,7 @@ GameObject:
   - component: {fileID: 997535821}
   - component: {fileID: 997535820}
   - component: {fileID: 997535823}
+  - component: {fileID: 997535824}
   m_Layer: 0
   m_Name: Main Camera
   m_TagString: MainCamera
@@ -10372,7 +10373,7 @@ Transform:
   m_GameObject: {fileID: 997535819}
   serializedVersion: 2
   m_LocalRotation: {x: 0.48814803, y: -0.18744211, z: 0.10821976, w: 0.8454972}
-  m_LocalPosition: {x: 2, y: 15, z: -11}
+  m_LocalPosition: {x: -2, y: 7, z: -3}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -10422,6 +10423,21 @@ MonoBehaviour:
     m_VarianceClampScale: 0.9
     m_ContrastAdaptiveSharpening: 0
   m_Version: 2
+--- !u!114 &997535824
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 997535819}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 78823ee72bcd6554a9dc1b7130a5cfad, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::CameraMove
+  target: {fileID: 2012253942}
+  smoothTime: 0.3
+  fallLimitY: -1
 --- !u!1 &999494442
 GameObject:
   m_ObjectHideFlags: 0
@@ -23054,7 +23070,6 @@ CanvasRenderer:
 SceneRoots:
   m_ObjectHideFlags: 0
   m_Roots:
-  - {fileID: 997535822}
   - {fileID: 336686134}
   - {fileID: 2012253942}
   - {fileID: 1174595091}
@@ -23063,3 +23078,4 @@ SceneRoots:
   - {fileID: 1218108541}
   - {fileID: 848558817}
   - {fileID: 1832425415}
+  - {fileID: 997535822}
