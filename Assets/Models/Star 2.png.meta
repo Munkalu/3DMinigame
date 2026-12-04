@@ -1,10 +1,10 @@
 fileFormatVersion: 2
-guid: cc09dca1bdad7e043a459150b59f2a38
+guid: 25397d9be6a20bb4f8970201716bd9a6
 TextureImporter:
   internalIDToNameTable:
   - first:
-      213: 8008236757493258230
-    second: star-images-9439_0
+      213: -8633253176391537618
+    second: Star 2_0
   externalObjects: {}
   serializedVersion: 13
   mipmaps:
@@ -102,13 +102,13 @@ TextureImporter:
     serializedVersion: 2
     sprites:
     - serializedVersion: 2
-      name: star-images-9439_0
+      name: Star 2_0
       rect:
         serializedVersion: 2
         x: 0
         y: 0
-        width: 600
-        height: 600
+        width: 514
+        height: 443
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -117,8 +117,8 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: 6f79c97c6e8f22f60800000000000000
-      internalID: 8008236757493258230
+      spriteID: e2c6b2d1af5803880800000000000000
+      internalID: -8633253176391537618
       vertices: []
       indices: 
       edges: []
@@ -137,7 +137,7 @@ TextureImporter:
     spriteCustomMetadata:
       entries: []
     nameFileIdTable:
-      star-images-9439_0: 8008236757493258230
+      Star 2_0: -8633253176391537618
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 
