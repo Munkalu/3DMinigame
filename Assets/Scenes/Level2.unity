@@ -793,6 +793,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 1ef6412d002310f45adcdb8473a7976f, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Seed
+  collectClip: {fileID: 8300000, guid: eb1df3c3d549852458eb63285f65ef67, type: 3}
 --- !u!135 &39897625
 SphereCollider:
   m_ObjectHideFlags: 0
@@ -2283,6 +2284,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 1ef6412d002310f45adcdb8473a7976f, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Seed
+  collectClip: {fileID: 8300000, guid: eb1df3c3d549852458eb63285f65ef67, type: 3}
 --- !u!135 &161932937
 SphereCollider:
   m_ObjectHideFlags: 0
@@ -3412,11 +3414,12 @@ MonoBehaviour:
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 264983392}
-  m_Enabled: 0
+  m_Enabled: 1
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: d21d835239cd10e479208647bb0ae0a8, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Checkpoint
+  checkpointClip: {fileID: 8300000, guid: b64acb7dd12bfc94f8711de6f0fb6178, type: 3}
   flagRenderer: {fileID: 670827706}
 --- !u!136 &264983395
 CapsuleCollider:
@@ -3769,6 +3772,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 1ef6412d002310f45adcdb8473a7976f, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Seed
+  collectClip: {fileID: 8300000, guid: eb1df3c3d549852458eb63285f65ef67, type: 3}
 --- !u!135 &284933319
 SphereCollider:
   m_ObjectHideFlags: 0
@@ -4323,6 +4327,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: da6a5545ba1b60d42bd895583c39f44f, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Bumper
+  boingClip: {fileID: 8300000, guid: 7de7faa5ad10f4648b51e2fb2a6f3c0f, type: 3}
   bounceForce: 5
 --- !u!1 &374631252
 GameObject:
@@ -5409,10 +5414,10 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 0cd44c1031e13a943bb63640046fad76, type: 3}
   m_Name: 
   m_EditorClassIdentifier: UnityEngine.UI::UnityEngine.UI.CanvasScaler
-  m_UiScaleMode: 0
+  m_UiScaleMode: 1
   m_ReferencePixelsPerUnit: 100
   m_ScaleFactor: 1
-  m_ReferenceResolution: {x: 800, y: 600}
+  m_ReferenceResolution: {x: 1920, y: 1080}
   m_ScreenMatchMode: 0
   m_MatchWidthOrHeight: 0
   m_PhysicalUnit: 3
@@ -5732,11 +5737,12 @@ MonoBehaviour:
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 577330650}
-  m_Enabled: 0
+  m_Enabled: 1
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: d21d835239cd10e479208647bb0ae0a8, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Checkpoint
+  checkpointClip: {fileID: 8300000, guid: b64acb7dd12bfc94f8711de6f0fb6178, type: 3}
   flagRenderer: {fileID: 2072466260}
 --- !u!136 &577330653
 CapsuleCollider:
@@ -6089,6 +6095,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 1ef6412d002310f45adcdb8473a7976f, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Seed
+  collectClip: {fileID: 8300000, guid: eb1df3c3d549852458eb63285f65ef67, type: 3}
 --- !u!135 &638053435
 SphereCollider:
   m_ObjectHideFlags: 0
@@ -6550,6 +6557,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: d21d835239cd10e479208647bb0ae0a8, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Checkpoint
+  checkpointClip: {fileID: 0}
   flagRenderer: {fileID: 0}
 --- !u!64 &670827705
 MeshCollider:
@@ -7710,6 +7718,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: da6a5545ba1b60d42bd895583c39f44f, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Bumper
+  boingClip: {fileID: 8300000, guid: 7de7faa5ad10f4648b51e2fb2a6f3c0f, type: 3}
   bounceForce: 5
 --- !u!65 &721500215
 BoxCollider:
@@ -9023,8 +9032,8 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::GameManager
   maxLives: 3
-  runLength: 120
-  targetTime: 45
+  runLength: 180
+  targetTime: 70
   pointsPerSeed: 100
 --- !u!1 &857814244
 GameObject:
@@ -12098,6 +12107,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 1ef6412d002310f45adcdb8473a7976f, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Seed
+  collectClip: {fileID: 8300000, guid: eb1df3c3d549852458eb63285f65ef67, type: 3}
 --- !u!135 &1165928283
 SphereCollider:
   m_ObjectHideFlags: 0
@@ -13918,11 +13928,11 @@ RectTransform:
   m_Children: []
   m_Father: {fileID: 519385757}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
-  m_AnchorMin: {x: 0.5, y: 0.5}
-  m_AnchorMax: {x: 0.5, y: 0.5}
-  m_AnchoredPosition: {x: -210, y: 175}
-  m_SizeDelta: {x: 200, y: 50}
-  m_Pivot: {x: 0.5, y: 0.5}
+  m_AnchorMin: {x: 0, y: 1}
+  m_AnchorMax: {x: 0, y: 1}
+  m_AnchoredPosition: {x: 35, y: -20}
+  m_SizeDelta: {x: 300, y: 250}
+  m_Pivot: {x: 0, y: 1}
 --- !u!1 &1333650632
 GameObject:
   m_ObjectHideFlags: 0
@@ -14754,6 +14764,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 1ef6412d002310f45adcdb8473a7976f, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Seed
+  collectClip: {fileID: 8300000, guid: eb1df3c3d549852458eb63285f65ef67, type: 3}
 --- !u!135 &1401127955
 SphereCollider:
   m_ObjectHideFlags: 0
@@ -16111,6 +16122,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: da6a5545ba1b60d42bd895583c39f44f, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Bumper
+  boingClip: {fileID: 8300000, guid: 7de7faa5ad10f4648b51e2fb2a6f3c0f, type: 3}
   bounceForce: 5
 --- !u!65 &1531166538
 BoxCollider:
@@ -16237,6 +16249,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 1ef6412d002310f45adcdb8473a7976f, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Seed
+  collectClip: {fileID: 8300000, guid: eb1df3c3d549852458eb63285f65ef67, type: 3}
 --- !u!135 &1537427540
 SphereCollider:
   m_ObjectHideFlags: 0
@@ -16922,6 +16935,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: da6a5545ba1b60d42bd895583c39f44f, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Bumper
+  boingClip: {fileID: 8300000, guid: 7de7faa5ad10f4648b51e2fb2a6f3c0f, type: 3}
   bounceForce: 5
 --- !u!65 &1588970697
 BoxCollider:
@@ -17048,6 +17062,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 1ef6412d002310f45adcdb8473a7976f, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Seed
+  collectClip: {fileID: 8300000, guid: eb1df3c3d549852458eb63285f65ef67, type: 3}
 --- !u!135 &1603738066
 SphereCollider:
   m_ObjectHideFlags: 0
@@ -17350,6 +17365,75 @@ MeshFilter:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1612673594}
   m_Mesh: {fileID: 10202, guid: 0000000000000000e000000000000000, type: 0}
+--- !u!1001 &1651495196
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 0}
+    m_Modifications:
+    - target: {fileID: 1093866952922955204, guid: 016d2af9b5b7bb946a32b870252aaaa2, type: 3}
+      propertyPath: m_Pitch
+      value: 1.84
+      objectReference: {fileID: 0}
+    - target: {fileID: 2516476228814628294, guid: 016d2af9b5b7bb946a32b870252aaaa2, type: 3}
+      propertyPath: m_Name
+      value: Music
+      objectReference: {fileID: 0}
+    - target: {fileID: 6514407195315824686, guid: 016d2af9b5b7bb946a32b870252aaaa2, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: 426.62332
+      objectReference: {fileID: 0}
+    - target: {fileID: 6514407195315824686, guid: 016d2af9b5b7bb946a32b870252aaaa2, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 270.5455
+      objectReference: {fileID: 0}
+    - target: {fileID: 6514407195315824686, guid: 016d2af9b5b7bb946a32b870252aaaa2, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 185.49297
+      objectReference: {fileID: 0}
+    - target: {fileID: 6514407195315824686, guid: 016d2af9b5b7bb946a32b870252aaaa2, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 6514407195315824686, guid: 016d2af9b5b7bb946a32b870252aaaa2, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 6514407195315824686, guid: 016d2af9b5b7bb946a32b870252aaaa2, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 6514407195315824686, guid: 016d2af9b5b7bb946a32b870252aaaa2, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 6514407195315824686, guid: 016d2af9b5b7bb946a32b870252aaaa2, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 6514407195315824686, guid: 016d2af9b5b7bb946a32b870252aaaa2, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 6514407195315824686, guid: 016d2af9b5b7bb946a32b870252aaaa2, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 6671917313215051734, guid: 016d2af9b5b7bb946a32b870252aaaa2, type: 3}
+      propertyPath: menuMusic
+      value: 
+      objectReference: {fileID: 8300000, guid: 3203f8eb6d1774e49b2c82aab792296e, type: 3}
+    - target: {fileID: 6671917313215051734, guid: 016d2af9b5b7bb946a32b870252aaaa2, type: 3}
+      propertyPath: levelMusic
+      value: 
+      objectReference: {fileID: 8300000, guid: 3203f8eb6d1774e49b2c82aab792296e, type: 3}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: 016d2af9b5b7bb946a32b870252aaaa2, type: 3}
 --- !u!1 &1659289444
 GameObject:
   m_ObjectHideFlags: 0
@@ -17509,6 +17593,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 1ef6412d002310f45adcdb8473a7976f, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Seed
+  collectClip: {fileID: 8300000, guid: eb1df3c3d549852458eb63285f65ef67, type: 3}
 --- !u!135 &1661373301
 SphereCollider:
   m_ObjectHideFlags: 0
@@ -18652,6 +18737,7 @@ GameObject:
   - component: {fileID: 1809281054}
   - component: {fileID: 1809281053}
   - component: {fileID: 1809281052}
+  - component: {fileID: 1809281056}
   m_Layer: 0
   m_Name: Seed(2)
   m_TagString: Untagged
@@ -18686,6 +18772,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 1ef6412d002310f45adcdb8473a7976f, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Seed
+  collectClip: {fileID: 8300000, guid: eb1df3c3d549852458eb63285f65ef67, type: 3}
 --- !u!135 &1809281053
 SphereCollider:
   m_ObjectHideFlags: 0
@@ -18764,6 +18851,103 @@ MeshFilter:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1809281050}
   m_Mesh: {fileID: 10207, guid: 0000000000000000e000000000000000, type: 0}
+--- !u!82 &1809281056
+AudioSource:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1809281050}
+  m_Enabled: 0
+  serializedVersion: 4
+  OutputAudioMixerGroup: {fileID: 0}
+  m_audioClip: {fileID: 0}
+  m_Resource: {fileID: 8300000, guid: eb1df3c3d549852458eb63285f65ef67, type: 3}
+  m_PlayOnAwake: 1
+  m_Volume: 1
+  m_Pitch: 1
+  Loop: 0
+  Mute: 0
+  Spatialize: 0
+  SpatializePostEffects: 0
+  Priority: 128
+  DopplerLevel: 1
+  MinDistance: 1
+  MaxDistance: 500
+  Pan2D: 0
+  rolloffMode: 0
+  BypassEffects: 0
+  BypassListenerEffects: 0
+  BypassReverbZones: 0
+  rolloffCustomCurve:
+    serializedVersion: 2
+    m_Curve:
+    - serializedVersion: 3
+      time: 0
+      value: 1
+      inSlope: 0
+      outSlope: 0
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0.33333334
+      outWeight: 0.33333334
+    - serializedVersion: 3
+      time: 1
+      value: 0
+      inSlope: 0
+      outSlope: 0
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0.33333334
+      outWeight: 0.33333334
+    m_PreInfinity: 2
+    m_PostInfinity: 2
+    m_RotationOrder: 4
+  panLevelCustomCurve:
+    serializedVersion: 2
+    m_Curve:
+    - serializedVersion: 3
+      time: 0
+      value: 0
+      inSlope: 0
+      outSlope: 0
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0.33333334
+      outWeight: 0.33333334
+    m_PreInfinity: 2
+    m_PostInfinity: 2
+    m_RotationOrder: 4
+  spreadCustomCurve:
+    serializedVersion: 2
+    m_Curve:
+    - serializedVersion: 3
+      time: 0
+      value: 0
+      inSlope: 0
+      outSlope: 0
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0.33333334
+      outWeight: 0.33333334
+    m_PreInfinity: 2
+    m_PostInfinity: 2
+    m_RotationOrder: 4
+  reverbZoneMixCustomCurve:
+    serializedVersion: 2
+    m_Curve:
+    - serializedVersion: 3
+      time: 0
+      value: 1
+      inSlope: 0
+      outSlope: 0
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0.33333334
+      outWeight: 0.33333334
+    m_PreInfinity: 2
+    m_PostInfinity: 2
+    m_RotationOrder: 4
 --- !u!1 &1816529499
 GameObject:
   m_ObjectHideFlags: 0
@@ -19015,7 +19199,7 @@ GameObject:
   - component: {fileID: 1827781976}
   - component: {fileID: 1827781979}
   m_Layer: 0
-  m_Name: InsideWall(7)
+  m_Name: Bumper
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -19126,6 +19310,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: da6a5545ba1b60d42bd895583c39f44f, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Bumper
+  boingClip: {fileID: 8300000, guid: 7de7faa5ad10f4648b51e2fb2a6f3c0f, type: 3}
   bounceForce: 5
 --- !u!1 &1829645926
 GameObject:
@@ -21052,6 +21237,7 @@ GameObject:
   - component: {fileID: 2012253939}
   - component: {fileID: 2012253938}
   - component: {fileID: 2012253937}
+  - component: {fileID: 2012253943}
   m_Layer: 0
   m_Name: Ball
   m_TagString: Player
@@ -21072,6 +21258,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::BallController
   board: {fileID: 1174595089}
+  bumpClip: {fileID: 8300000, guid: b10cc50ef9766c54c9fa39b6ce8bac08, type: 3}
 --- !u!54 &2012253938
 Rigidbody:
   m_ObjectHideFlags: 0
@@ -21192,6 +21379,103 @@ Transform:
   m_Children: []
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!82 &2012253943
+AudioSource:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2012253936}
+  m_Enabled: 1
+  serializedVersion: 4
+  OutputAudioMixerGroup: {fileID: 0}
+  m_audioClip: {fileID: 0}
+  m_Resource: {fileID: 0}
+  m_PlayOnAwake: 1
+  m_Volume: 1
+  m_Pitch: 1
+  Loop: 0
+  Mute: 0
+  Spatialize: 0
+  SpatializePostEffects: 0
+  Priority: 128
+  DopplerLevel: 1
+  MinDistance: 1
+  MaxDistance: 500
+  Pan2D: 0
+  rolloffMode: 0
+  BypassEffects: 0
+  BypassListenerEffects: 0
+  BypassReverbZones: 0
+  rolloffCustomCurve:
+    serializedVersion: 2
+    m_Curve:
+    - serializedVersion: 3
+      time: 0
+      value: 1
+      inSlope: 0
+      outSlope: 0
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0.33333334
+      outWeight: 0.33333334
+    - serializedVersion: 3
+      time: 1
+      value: 0
+      inSlope: 0
+      outSlope: 0
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0.33333334
+      outWeight: 0.33333334
+    m_PreInfinity: 2
+    m_PostInfinity: 2
+    m_RotationOrder: 4
+  panLevelCustomCurve:
+    serializedVersion: 2
+    m_Curve:
+    - serializedVersion: 3
+      time: 0
+      value: 0
+      inSlope: 0
+      outSlope: 0
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0.33333334
+      outWeight: 0.33333334
+    m_PreInfinity: 2
+    m_PostInfinity: 2
+    m_RotationOrder: 4
+  spreadCustomCurve:
+    serializedVersion: 2
+    m_Curve:
+    - serializedVersion: 3
+      time: 0
+      value: 0
+      inSlope: 0
+      outSlope: 0
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0.33333334
+      outWeight: 0.33333334
+    m_PreInfinity: 2
+    m_PostInfinity: 2
+    m_RotationOrder: 4
+  reverbZoneMixCustomCurve:
+    serializedVersion: 2
+    m_Curve:
+    - serializedVersion: 3
+      time: 0
+      value: 1
+      inSlope: 0
+      outSlope: 0
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0.33333334
+      outWeight: 0.33333334
+    m_PreInfinity: 2
+    m_PostInfinity: 2
+    m_RotationOrder: 4
 --- !u!1 &2019084179
 GameObject:
   m_ObjectHideFlags: 0
@@ -21799,6 +22083,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: d21d835239cd10e479208647bb0ae0a8, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Checkpoint
+  checkpointClip: {fileID: 0}
   flagRenderer: {fileID: 0}
 --- !u!64 &2072466259
 MeshCollider:
@@ -23070,6 +23355,7 @@ CanvasRenderer:
 SceneRoots:
   m_ObjectHideFlags: 0
   m_Roots:
+  - {fileID: 997535822}
   - {fileID: 336686134}
   - {fileID: 2012253942}
   - {fileID: 1174595091}
@@ -23078,4 +23364,4 @@ SceneRoots:
   - {fileID: 1218108541}
   - {fileID: 848558817}
   - {fileID: 1832425415}
-  - {fileID: 997535822}
+  - {fileID: 1651495196}

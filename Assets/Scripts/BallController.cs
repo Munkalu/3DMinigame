@@ -5,6 +5,7 @@ public class BallController : MonoBehaviour
     Rigidbody rb;
     Vector3 startPoint;
     [SerializeField] BoardTilt board;
+    [SerializeField] AudioClip bumpClip;
     Transform checkpoint;
     void Start()
     {
@@ -27,5 +28,15 @@ public class BallController : MonoBehaviour
             transform.position = startPoint;
         }
         
+    }
+    void OnCollisionEnter(Collision collision){
+        if(collision.GetContact(0).normal.y>0.5f){
+             return;
+        }
+        float impact = collision.relativeVelocity.magnitude;
+        if(impact<.3f){
+            return;
+        }
+        GetComponent<AudioSource>().PlayOneShot(bumpClip,3f);
     }
 }

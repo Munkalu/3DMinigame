@@ -9,6 +9,8 @@ public class ResultsDisplay : MonoBehaviour
     [SerializeField] GameObject myButton;
     [SerializeField] GameObject pebbleDance;
     [SerializeField] GameObject pebblesDance;
+    [SerializeField] AudioClip VictoryMusic;
+    [SerializeField] AudioClip LossMusic;
     void Start()
     {
         myButton.SetActive(GameManager.won && GameManager.lastLevel == "Level1");
@@ -25,9 +27,11 @@ public class ResultsDisplay : MonoBehaviour
         } 
         if(GameManager.won){
             titleText.text = "Level Complete!";
+            MusicManager.instance.PlayTrack(VictoryMusic);
         }
         else{
             titleText.text = "GAME OVER!";
+            MusicManager.instance.PlayTrack(LossMusic);
         }
         statsText.text = "Score: " + GameManager.finalScore +
          "\nSeeds: " + GameManager.seedsResult + "/" + GameManager.totalSeedsResult 
